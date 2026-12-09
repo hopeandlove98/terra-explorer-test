@@ -1,0 +1,2 @@
+Terra Explorer 4.1 Purple Edition – testversjon
+Behold sikkerhetskopi av 4.0. Test på HTTPS før produksjon. Eksisterende lokale lagringsnøkler beholdt. Admin bruker eksisterende Supabase RPC. Kartverkets DTM WMS er dokumentert CC BY 4.0; faktisk kartrespons og projeksjon må testes. Esri og OpenTopoMap er deaktivert i kartvelgeren inntil vilkår er avklart. Ikke ferdig: øvrige kartlag, 3D, offlinekart, e-postmaler, betaling, Premium-innholdsregler, avanserte import- og måleverktøy.

@@ -1,0 +1,1 @@
+{"name": "Terra Explorer", "short_name": "Terra", "start_url": "./index.html", "display": "standalone", "background_color": "#10091e", "theme_color": "#211530", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
