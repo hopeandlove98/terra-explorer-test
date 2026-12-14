@@ -1,2 +1,2 @@
-Terra Explorer 4.1 – Test 3
-Kun testprosjekt. NGU løsmasser er en uverifisert testintegrasjon. Ingen nye databaseendringer. Tegnforklaringer uten verifisert skala viser forklaring, ikke tall. Måling er omtrentlig.
+Terra Explorer 4.1 – Test 4
+Kun testprosjekt. Ingen databaseendringer. Nye NGU-lag hentes fra GetCapabilities i nettleseren; CORS og kartvisning må testes. Nye kataloglag må velges på nytt etter omlasting. Tegnforklaring med zoom.
