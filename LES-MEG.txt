@@ -1,2 +1,1 @@
-Terra Explorer 4.1 – Test 4
-Kun testprosjekt. Ingen databaseendringer. Nye NGU-lag hentes fra GetCapabilities i nettleseren; CORS og kartvisning må testes. Nye kataloglag må velges på nytt etter omlasting. Tegnforklaring med zoom.
+Terra Explorer 4.1 – Test 5. Geologi: klikkmodus for metaller og industrimineraler, kun ved annonsert GetFeatureInfo. Nettlesertest gjenstår. Ingen databaseendringer. Kartpunkt er ikke verifisert forekomst. Andre kartlags vilkår må kontrolleres før lansering.
