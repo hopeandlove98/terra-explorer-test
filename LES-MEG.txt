@@ -1,1 +1,2 @@
-Test 9A.1 – NGU-register. 11 regionale uttrekk, deduplisert etter NAVNEROM og LOKALID. Full dekning ikke verifisert. Kun punktdata. Eksisterende lagringsnøkler beholdt. Last opp alle sju filer til test-repositoriet.
+TERRA EXPLORER 4.1 – TEST 9B.1
+Last opp alle sju filer til test-repositoriet. Kontroller at overskriften viser Test 9B.1. Navigasjon har Kompass og Høydemåler. 8590 NGU-punkter, full geografisk dekning ikke verifisert. Eksisterende lagringsnøkler beholdt. Kartverket-oppslag krever nett og sender koordinater etter aktivering. Feltprøving gjenstår. Ikke slett nettstedsdata.
