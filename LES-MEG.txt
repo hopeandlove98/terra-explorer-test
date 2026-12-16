@@ -1,2 +1,4 @@
 TERRA EXPLORER 4.1 – TEST 9B.1
 Last opp alle sju filer til test-repositoriet. Kontroller at overskriften viser Test 9B.1. Navigasjon har Kompass og Høydemåler. 8590 NGU-punkter, full geografisk dekning ikke verifisert. Eksisterende lagringsnøkler beholdt. Kartverket-oppslag krever nett og sender koordinater etter aktivering. Feltprøving gjenstår. Ikke slett nettstedsdata.
+
+Test 9C: Last opp alle sju filer til testrepo. Ny destinasjonsvelger, luftlinje, nærhetsindikator, kompakt kompass og snittfart. Test alle valg, fjern mål, GPS av/på, høydemåler, tidligere data og kompassreferanse. Ingen ruteplanlegging.
