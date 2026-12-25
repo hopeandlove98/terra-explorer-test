@@ -1,4 +1,47 @@
-TERRA EXPLORER 4.1 – TEST 9B.1
-Last opp alle sju filer til test-repositoriet. Kontroller at overskriften viser Test 9B.1. Navigasjon har Kompass og Høydemåler. 8590 NGU-punkter, full geografisk dekning ikke verifisert. Eksisterende lagringsnøkler beholdt. Kartverket-oppslag krever nett og sender koordinater etter aktivering. Feltprøving gjenstår. Ikke slett nettstedsdata.
+TERRA EXPLORER 4.1 – TEST 10A (Purple Edition)
+Bygd videre på Test 9C. Kun testprosjekt – ikke produksjonslansering.
 
-Test 9C: Last opp alle sju filer til testrepo. Ny destinasjonsvelger, luftlinje, nærhetsindikator, kompakt kompass og snittfart. Test alle valg, fjern mål, GPS av/på, høydemåler, tidligere data og kompassreferanse. Ingen ruteplanlegging.
+INSTALLASJON
+1. Ta gjerne sikkerhetskopi av eksisterende funn. Ikke slett nettstedsdata.
+2. Pakk ut ZIP-filen og last opp alle åtte filene i roten av test-repositoriet:
+   https://github.com/hopeandlove98/terra-explorer-test/upload/main
+3. Commit, vent på GitHub Pages og åpne:
+   https://hopeandlove98.github.io/terra-explorer-test/
+4. Kontroller at overskriften viser Test 10A.
+Ingen ny SQL eller andre databaseendringer kreves.
+
+TEST UTEN NØKKEL
+Meny > Navigasjon > Turplanlegger og parkering (eller Turplan-knappen på kartet).
+- Velg et startpunkt og turmål på kartet eller med koordinater.
+- Velg ett eller flere mulige parkeringspunkter. Velg ett som turstart.
+- Legg inn punkter langs turen; velg én vei, tur/retur eller rundtur med egne returpunkter.
+- Trykk Tegn egen rute og Vis rute på kart. Lilla stiplet linje er EGEN tegning,
+  ikke et automatisk forslag som følger stier. Avstand og gangtid er omtrentlige.
+- Aktiver Kartverkets fotruter. Kontroller om de vises; dekningen er ufullstendig.
+- Lagre tur, lukk og åpne igjen. Planen er kun lokal. GPS-spor, funn og øvrige
+  tidligere lagringsnøkler er uendret, og 8590 NGU-punkter er inkludert.
+- Test 9C-kompass, destinasjon, høydemåler, GPS, registrering og innlogging igjen.
+
+VALGFRI TEST AV AUTOMATISK RUTEBEREGNING
+- Opprett din egen HeiGIT Standard API-nøkkel på https://account.heigit.org/
+- Les gjeldende vilkår https://account.heigit.org/info/tos før bruk.
+- I turplanleggeren, åpne Rutetjeneste (valgfri test), legg inn egen nøkkel og
+  aktiver. Nøkkel beholdes i minnet fram til siden lukkes/lastes på nytt.
+  Ikke legg nøkkelen i GitHub, del den i chat eller bruk den som en delt appnøkkel.
+- Velg offentlig, ikke-personlig start og mål. Trykk Finn parkering nær turmålet.
+  Kartlagte parkeringer er forslag, ikke bekreftet juridisk tilgjengelighet.
+- Velg parkering og trykk Beregn gang- / bilrute. Blå er bilrute til parkering;
+  lilla heltrukken er gangrute. Ingen falsk rute vises ved tjenestefeil.
+- Posisjoner fra GPS og private funn blir ikke sendt til HeiGIT. Kun eksplisitt
+  bekreftede offentlige kartpunkter. Stedsnavnsøk går til Kartverket.
+- Automatisk geometri hentes på nytt; bare turplanen lagres lokalt.
+- Tjenestens reelle svar, kvoter, CORS og bruksvilkår må feltprøves og kontrolleres.
+  Offentlig lansering krever serverbeskyttet nøkkel, kvotekontroll og
+  gjennomgang av lisens, personvern og tjenestevilkår.
+- CC BY-SA 4.0 på HeiGIT-resultater og OpenStreetMap-kilde er merket i appen.
+  Turrutebasen fra Kartverket er CC BY 4.0.
+  Dokumentasjon: https://playground.heigit.org/
+  Kartkilde: https://kartkatalog.geonorge.no/no/metadata/5eb2d447-752b-49f3-9acb-28d9461b2564
+
+Kontroller alltid adkomst, privat vei, parkering, skilting, terreng og vær.
+Ikke følg en linje inn i farlige gruver, over stup eller annet ufremkommelig terreng.
